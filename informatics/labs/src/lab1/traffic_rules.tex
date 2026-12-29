@@ -1,0 +1,21 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{geometry}
+\geometry{margin=2cm}
+
+\begin{document}
+
+\begin{center}
+  \fbox{\underline{\textbf{Правила дорожного движения}}}
+\end{center}
+
+\begin{enumerate}
+  \item Переходите улицу только на зеленый свет.
+  \item\label{tram} Стоящий рядом трамвай обходить можно, а автобус~-- нет.
+\end{enumerate}
+
+Согласно правилу~\ref{tram}, сформулированному на стр.~\pageref{tram}, обходить стоящий автобус нельзя.
+
+\end{document}
