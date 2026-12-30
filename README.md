@@ -40,3 +40,7 @@
 </div>
 
 Статус проекта: ветка main (основная версия), актуальные правки из feature/conflict-demo
+
+## Пройденные курсы
+- [Основы Git и GitHub](stepik-certificate-252829-1089240.pdf)
+- [Система контроля версий. Git/Gitlab](certificate2.png)
